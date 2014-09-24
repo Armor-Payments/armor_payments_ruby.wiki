@@ -1,7 +1,9 @@
+
 >  **require 'armor_payments'**
  => false
 
 >  client = ArmorPayments::API.new 'fac5d8a4eab1c348925a7a5421367d86', '6956753620b1cdecfbbcbe4a6f3287a4b748edc6b8eff1e8d8dbf23b679db8d5', sandbox=true
+
  => #<ArmorPayments::API:0x00000004cbc038 @authenticator=#<ArmorPayments::Authenticator:0x00000004cbc010 @api_key="fac5d8a4eab1c348925a7a5421367d86", @api_secret="6956753620b1cdecfbbcbe4a6f3287a4b748edc6b8eff1e8d8dbf23b679db8d5">, @sandbox=true>
 
 > client.accounts.create({"company"=>"TestCo", "user_name"=>"Test", "user_email"=>"te2st@example.com", "user_phone"=>"1231234567"})
