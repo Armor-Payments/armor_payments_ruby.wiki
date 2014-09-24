@@ -1,5 +1,4 @@
-
->  **require 'armor_payments'**
+>  require 'armor_payments'
  => false
 
 >  client = ArmorPayments::API.new 'fac5d8a4eab1c348925a7a5421367d86', '6956753620b1cdecfbbcbe4a6f3287a4b748edc6b8eff1e8d8dbf23b679db8d5', sandbox=true
